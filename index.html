@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estilo Glow Up - Medias con Brillo</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ffb6e6, #ffe6f7);
+      color: #333;
+      text-align: center;
+      overflow-x: hidden;
+    }
+    header {
+      background-color: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(10px);
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      color: #e75480;
+      text-shadow: 0 0 10px rgba(255, 105, 180, 0.6);
+    }
+    header p {
+      font-size: 1.2rem;
+      color: #666;
+      margin-top: -10px;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+    .gallery img {
+      width: 100%;
+      height: auto;
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 30px rgba(255, 105, 180, 0.5);
+    }
+    @keyframes sparkle {
+      0% { background-position: 0 0; }
+      100% { background-position: 100% 100%; }
+    }
+    .sparkle {
+      position: relative;
+      overflow: hidden;
+    }
+    .sparkle::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 200%;
+      height: 200%;
+      background: url('https://www.transparenttextures.com/patterns/stardust.png') repeat;
+      opacity: 0.5;
+      animation: sparkle 10s linear infinite;
+      pointer-events: none;
+    }
+    .whatsapp-btn {
+      display: inline-block;
+      background-color: #25d366;
+      color: white;
+      font-size: 1.2rem;
+      padding: 15px 25px;
+      border-radius: 50px;
+      text-decoration: none;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      transition: transform 0.2s ease;
+    }
+    .whatsapp-btn:hover {
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+  <header class="sparkle">
+    <h1>Estilo Glow Up ✨</h1>
+    <p>Medias con Brillo desde Puerto Madryn 💖</p>
+  </header>
+
+  <section class="gallery sparkle">
+    <img src="https://i.postimg.cc/Cnft8k7H/Screenshot-20251026-182802-Instagram.png" alt="Medias con brillo 1">
+    <img src="https://i.postimg.cc/7Cdn2cRY/Screenshot-20251023-145812-Instagram.png" alt="Medias con brillo 2">
+    <img src="https://i.postimg.cc/tZ6ttk0b/Screenshot-20251023-145907-Instagram.png" alt="Medias con brillo 3">
+    <img src="https://i.postimg.cc/McNmQ4Lp/Screenshot-20251026-182749-Instagram.png" alt="Medias con brillo 4">
+  </section>
+
+  <a href="https://wa.me/2804951203" class="whatsapp-btn" target="_blank">💬 Pedí por WhatsApp</a>
+</body>
+</html>
